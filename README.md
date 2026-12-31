@@ -63,3 +63,8 @@
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
 </p>
 <br>
+
+
+## 📝 Latest writing
+
+- [Job Search with the Help of AI: Automate It with ChatGPT](https://gagandev.in/blog/job-search-with-ai/) — practical prompts, scheduled job discovery and a human-in-the-loop workflow.
